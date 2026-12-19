@@ -1,0 +1,190 @@
+(base) corona@corona:~$ tio -l
+Device            TID     Uptime [s] Driver           Description
+----------------- ---- ------------- ---------------- --------------------------
+/dev/ttyS4        eV0Z     14212.482 port             16550A UART
+/dev/ttyUSB0      gDvQ     14194.823 cp210x           CP2102 USB to UART Bridge Controller
+
+By-id
+--------------------------------------------------------------------------------
+/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0
+
+By-path
+--------------------------------------------------------------------------------
+/dev/serial/by-path/pci-0000:00:14.0-usb-0:1.1.3.3:1.0-port0
+/dev/serial/by-path/pci-0000:00:14.0-usbv2-0:1.1.3.3:1.0-port0
+(base) corona@corona:~$ tio -b 115200 /dev/ttyUSB0
+[14:56:07.493] tio 3.9
+[14:56:07.493] Press ctrl-t q to quit
+[14:56:07.495] Connected to /dev/ttyUSB0
+
+
+U-Boot 2026.10 (Dec 17 2026 - 02:24:47 -0500)
+
+DRAM:  7.9 GiB
+RPI 4 Model B (0xd03114)
+Core:  214 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Unable to read "uboot.env" from mmc0:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 13 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 0
+Card did not respond to voltage select! : -110
+Cannot persist EFI variables without system partition
+** Booting bootflow '<NULL>' with efi_mgr
+Loading Boot0000 'mmc 0' failed
+EFI boot manager: Cannot load any image
+Boot failed (err=-14)
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+DHCP client bound to address 192.168.1.144 (3 ms)
+missing environment variable: pxeuuid
+Retrieving file: pxelinux.cfg/01-dc-a6-32-e9-a6-36
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/01-dc-a6-32-e9-a6-36'.
+Load address: 0x5500000
+Loading: ICMP destination unreachable (port unreachable) from 192.168.1.1
+
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0A80190
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A80190'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0A8019
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A8019'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0A801
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A801'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0A80
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A80'.
+Load address: 0x5500000
+Loading: 
+Abort
+Retrieving file: pxelinux.cfg/C0A8
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A8'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0A
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0A'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C0
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C0'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/C
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/C'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/default-arm-bcm283x-rpi
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/default-arm-bcm283x-rpi'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/default-arm-bcm283x
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/default-arm-bcm283x'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/default-arm
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/default-arm'.
+Load address: 0x5500000
+Loading: ICMP destination unreachable (port unreachable) from 192.168.1.1
+
+TFTP error: -1 (Request timeout)
+Retrieving file: pxelinux.cfg/default
+Using ethernet@7d580000 device
+TFTP from server 192.168.1.1; our IP address is 192.168.1.144
+Filename 'pxelinux.cfg/default'.
+Load address: 0x5500000
+Loading: 
+TFTP error: -1 (Request timeout)
+U-Boot> printenv
+arch=arm
+baudrate=115200
+board=rpi
+board_name=4 Model B
+board_rev=0x11
+board_rev_scheme=1
+board_revision=0xD03114
+boot_targets=mmc usb pxe dhcp
+bootcmd=bootflow scan
+bootdelay=2
+bootm_size=0x20000000
+bootp_arch=b
+bootp_vci=PXEClient:Arch:0000b:UNDI:003000
+cpu=armv8
+dhcpuboot=usb start; dhcp u-boot.uimg; bootm
+dnsip=8.8.8.8
+dnsip2=192.168.1.1
+ethact=ethernet@7d580000
+ethaddr=dc:a6:32:e9:a6:36
+fdt_addr=3af02b90
+fdt_addr_r=0x05600000
+fdtcontroladdr=3af02b90
+fdtfile=broadcom/bcm2711-rpi-4-b.dtb
+gatewayip=192.168.1.1
+ipaddr=192.168.1.144
+kernel_addr_r=0x00080000
+kernel_comp_addr_r=0x02000000
+kernel_comp_size=0x03400000
+loadaddr=0x1000000
+netmask=255.255.255.0
+preboot=pci enum; usb start;
+pxefile_addr_r=0x05500000
+ramdisk_addr_r=0x05700000
+scriptaddr=0x05400000
+serial#=1000000072777cd9
+serverip=192.168.1.1
+soc=bcm283x
+stderr=serial,vidconsole
+stdin=serial,usbkbd
+stdout=serial,vidconsole
+usb_ignorelist=0x1050:*,
+usbethaddr=dc:a6:32:e9:a6:36
+vendor=raspberrypi
+
+Environment size: 968/16380 bytes
+U-Boot> 
